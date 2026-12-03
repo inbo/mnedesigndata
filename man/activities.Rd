@@ -20,9 +20,13 @@ REP-workflow. The field activities are used in the REP to create the designed
 sampling unit calendar of field activity groups
 (\code{\link{fag_stratum_grts_calendar}}). Several other activities are used in
 fieldwork optimization steps outside of the REP.
+
+Not all activities are necessarily still in use, i.e. implied by the activity
+groups listed in \code{\link{activity_sequences}}.
 }
 \seealso{
 Other defining REP objects:
+\code{\link{activity_groups}},
 \code{\link{activity_sequences}},
 \code{\link{domains}},
 \code{\link{mod_scheme_vars}},

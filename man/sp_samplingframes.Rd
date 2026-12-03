@@ -29,6 +29,7 @@ in a module. A summarized result of that final step can be found in
 \seealso{
 Other defining REP objects:
 \code{\link{activities}},
+\code{\link{activity_groups}},
 \code{\link{activity_sequences}},
 \code{\link{domains}},
 \code{\link{mod_scheme_vars}},
