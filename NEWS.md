@@ -1,5 +1,9 @@
 # mnedesigndata (development version)
 
+_`rep_0.19.0` | `fieldworgsnippets_0.20.0_rep_0.19.0`_
+
+- Add documentation about the new object `activity_groups` and adjust documentation of some other objects accordingly.
+
 # mnedesigndata 0.3.1 (2026-10-26)
 
 _`rep_0.18.0` | `fieldworgsnippets_0.19.0_rep_0.18.0`_
