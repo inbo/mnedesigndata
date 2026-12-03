@@ -115,8 +115,9 @@
 #'   during which the field activity group is scheduled in the spatial sampling
 #'   unit.
 #'
-#' @field field_activity_group Factor. A defined group of field activities. Many
-#'   field activity groups consist of just one field activity.
+#' @field field_activity_group Factor. A defined group of field activities that
+#'   are carried out on the same occasion. Many field activity groups consist of
+#'   just one field activity.
 #'
 #' @field rank Integer. A rank number representing the order of execution
 #'   relative to other field activity groups that are scheduled in the same date
