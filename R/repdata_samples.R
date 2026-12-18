@@ -100,7 +100,7 @@ NULL
 #'
 #' The spatiotemporal samples are not further used in the REP workflow, but the
 #' object can be useful to add some attributes to FAG occasions from
-#' [`fag_stratum_grts_calendar`], such as the involved scheme, module combo,
+#' [`fag_strata_grts_calendar`], such as the involved scheme, module combo,
 #' panel set and targetpanel. This has been done in the 'code snippets' (e.g.
 #' [`fieldwork_shortterm_prioritization_by_stratum`]).
 #'
@@ -115,18 +115,28 @@ NULL
 
 #' Designed fieldwork calendar
 #'
-#' The data frame `fag_stratum_grts_calendar` represents the designed sampling
+#' The data frame `fag_strata_grts_calendar` represents the designed sampling
 #' unit calendar – across schemes – of the distinguished field activity groups
-#' (FAGs). It has unique combinations of `stratum`, `grts_address`,
+#' (FAGs). It has unique combinations of `strata`, `grts_address`,
 #' `date_interval` and `field_activity_group`.
 #'
-#' `fag_stratum_grts_calendar` is derived from the scheme-specific FAG calendars
+#' `fag_strata_grts_calendar` is derived from the scheme-specific FAG calendars
 #' (object [`scheme_moco_ps_spsubset_fag_stratum_sppost_spsamples_calendar`]) by
 #' eliminating spatiotemporal duplication and taking into account the highest
 #' required FAG frequency across schemes.
 #'
-#' `fag_stratum_grts_calendar` can have extensions included, i.e. appended FAG
-#' occasions according to older `fag_stratum_grts_calendar` versions, i.e. from
+#' While the scheme-specific FAG calendars (object
+#' [`scheme_moco_ps_spsubset_fag_stratum_sppost_spsamples_calendar`]) are at the
+#' level of the spatial sampling units, the `stratum` column has been nested
+#' into a `strata` column when these strata effectively co-occur – currently
+#' this is allowed for lentic types. Such FAG occasions with the same FAG, date
+#' interval and GRTS address across such strata are called **matching
+#' occasions**. A matching occasion can be regarded as a single FAG occasion
+#' (single row) and it is technically defined by the `strata` column containing
+#' more than one stratum.
+#'
+#' `fag_strata_grts_calendar` can have extensions included, i.e. appended FAG
+#' occasions according to older `fag_strata_grts_calendar` versions, i.e. from
 #' older REP versions. This subset can be seen by inspecting the object
 #' `cal_old_continuation`. Some of these rows may even concern spatial sampling
 #' units that are missing from the [current spatiotemporal
@@ -140,5 +150,5 @@ NULL
 #'
 #' @family REP objects of the design outcome
 #'
-#' @name fag_stratum_grts_calendar
+#' @name fag_strata_grts_calendar
 NULL

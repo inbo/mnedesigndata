@@ -6,7 +6,7 @@
 #' Several attributes are given and not all categories are further used by the
 #' REP-workflow. The field activities are used in the REP to create the designed
 #' sampling unit calendar of field activity groups
-#' ([`fag_stratum_grts_calendar`]). Several other activities are used in
+#' ([`fag_strata_grts_calendar`]). Several other activities are used in
 #' fieldwork optimization steps outside of the REP.
 #'
 #' Not all activities are necessarily still in use, i.e. implied by the activity
