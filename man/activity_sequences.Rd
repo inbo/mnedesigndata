@@ -12,9 +12,9 @@ The REP (revisitplan) workflow. See
 }
 \description{
 The data frame \code{activity_sequences} defines the available activity sequences.
-An activity sequence is a set of activities (from \code{\link{activities}}) that are
-tied together at location level for a specific scheme in a module, with a
-specific chronological order and a specific intent.
+An activity sequence is a set of activity groups (from \code{\link{activity_groups}})
+that are tied together at location level for a specific scheme in a module,
+with a specific chronological order and a specific intent.
 }
 \details{
 The intent of an activity sequence is to be seen in the context of a scheme
@@ -28,20 +28,16 @@ Some activities in an activity sequence may have different panel designs, due
 to the nature of the activity or other requirements or restrictions, so the
 frequency of some activities may be higher but the overall chronology remains
 in place.
+
+The data frame does not contain older versions of activity sequences; it
+reflects the current activity sequences only. This in turn defines which
+activity groups (from \code{\link{activity_groups}}) and activities (from
+\code{\link{activities}}) are currently accepted and supported in the REP workflow.
 }
-\section{Note}{
-
-
-Currently, \code{activity_sequences} is also the place where the activity groups
-are inherently defined (i.e. which activities they are composed of),
-although this is no logical place for this. The plan is to isolate that
-aspect so that \code{activity_sequences} can be replaced by an object
-\code{activity_group_sequences}.
-}
-
 \seealso{
 Other defining REP objects:
 \code{\link{activities}},
+\code{\link{activity_groups}},
 \code{\link{domains}},
 \code{\link{mod_scheme_vars}},
 \code{\link{module_domains}},

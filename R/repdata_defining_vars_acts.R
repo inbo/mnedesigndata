@@ -6,8 +6,11 @@
 #' Several attributes are given and not all categories are further used by the
 #' REP-workflow. The field activities are used in the REP to create the designed
 #' sampling unit calendar of field activity groups
-#' ([`fag_stratum_grts_calendar`]). Several other activities are used in
+#' ([`fag_strata_grts_calendar`]). Several other activities are used in
 #' fieldwork optimization steps outside of the REP.
+#'
+#' Not all activities are necessarily still in use, i.e. implied by the activity
+#' groups listed in [`activity_sequences`].
 #'
 #' @inherit modules source format
 #'
@@ -19,12 +22,34 @@ NULL
 
 
 
+#' Activity groups
+#'
+#' The data frame `activity_groups` defines activity groups. An activity group
+#' is a set of activities to be carried out on the same occasion.
+#'
+#' An activity group can consist of just one activity and the same activity may
+#' be present in multiple activity groups. This setup allows to represent all
+#' activities from [`activities`] in the data frame. It also allows to define
+#' activity sequences ([`activity_sequences`]) using activity groups. Not all
+#' activity groups defined by `activity_groups` are necessarily still in use by
+#' [`activity_sequences`].
+#'
+#' @inherit modules source format
+#'
+#' @family defining REP objects
+#' @concept REP objects that define variables and activities
+#'
+#' @name activity_groups
+NULL
+
+
+
 #' Activity sequences
 #'
 #' The data frame `activity_sequences` defines the available activity sequences.
-#' An activity sequence is a set of activities (from [`activities`]) that are
-#' tied together at location level for a specific scheme in a module, with a
-#' specific chronological order and a specific intent.
+#' An activity sequence is a set of activity groups (from [`activity_groups`])
+#' that are tied together at location level for a specific scheme in a module,
+#' with a specific chronological order and a specific intent.
 #'
 #' The intent of an activity sequence is to be seen in the context of a scheme
 #' in a module, and relates to data collection for one or more variables. An
@@ -38,13 +63,10 @@ NULL
 #' frequency of some activities may be higher but the overall chronology remains
 #' in place.
 #'
-#' @section Note:
-#'
-#'   Currently, `activity_sequences` is also the place where the activity groups
-#'   are inherently defined (i.e. which activities they are composed of),
-#'   although this is no logical place for this. The plan is to isolate that
-#'   aspect so that `activity_sequences` can be replaced by an object
-#'   `activity_group_sequences`.
+#' The data frame does not contain older versions of activity sequences; it
+#' reflects the current activity sequences only. This in turn defines which
+#' activity groups (from [`activity_groups`]) and activities (from
+#' [`activities`]) are currently accepted and supported in the REP workflow.
 #'
 #' @inherit modules source format
 #'

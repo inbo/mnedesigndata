@@ -24,6 +24,7 @@ regex \code{"^31|^2190_a"}) and to type \code{8310}.
 \seealso{
 Other defining REP objects:
 \code{\link{activities}},
+\code{\link{activity_groups}},
 \code{\link{activity_sequences}},
 \code{\link{domains}},
 \code{\link{mod_scheme_vars}},

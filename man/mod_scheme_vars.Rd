@@ -37,6 +37,7 @@ object.
 \seealso{
 Other defining REP objects:
 \code{\link{activities}},
+\code{\link{activity_groups}},
 \code{\link{activity_sequences}},
 \code{\link{domains}},
 \code{\link{module_domains}},

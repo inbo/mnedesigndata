@@ -1,3 +1,12 @@
+# mnedesigndata 0.4.0 (2026-12-18)
+
+_`rep_0.19.0` | `fieldworgsnippets_0.20.0_rep_0.19.0`_
+
+- Add documentation about the new object `activity_groups` and adjust documentation of some other objects accordingly.
+- Update name and documentation of the designed fieldwork calendar (before: `fag_stratum_grts_calendar`; now: `fag_strata_grts_calendar`).
+- `fieldwork_shortterm_prioritization_by_stratum`: document new columns `scheme_moco_ps` and `strata` and adjust documentation elsewhere, since this object was refactored.
+
+
 # mnedesigndata 0.3.1 (2026-10-26)
 
 _`rep_0.18.0` | `fieldworgsnippets_0.19.0_rep_0.18.0`_
