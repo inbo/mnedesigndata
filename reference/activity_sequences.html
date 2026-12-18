@@ -43,9 +43,9 @@
 
 <meta property="og:title" content="Activity sequences — activity_sequences" />
 <meta property="og:description" content="The data frame activity_sequences defines the available activity sequences.
-An activity sequence is a set of activities (from activities) that are
-tied together at location level for a specific scheme in a module, with a
-specific chronological order and a specific intent." />
+An activity sequence is a set of activity groups (from activity_groups)
+that are tied together at location level for a specific scheme in a module,
+with a specific chronological order and a specific intent." />
 
 
 
@@ -77,7 +77,7 @@ specific chronological order and a specific intent." />
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">mnedesigndata</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="Released version">0.3.1</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="Released version">0.4.0</span>
       </span>
     </div>
 
@@ -123,9 +123,9 @@ specific chronological order and a specific intent." />
 
     <div class="ref-description">
     <p>The data frame <code>activity_sequences</code> defines the available activity sequences.
-An activity sequence is a set of activities (from <code><a href='activities.html'>activities</a></code>) that are
-tied together at location level for a specific scheme in a module, with a
-specific chronological order and a specific intent.</p>
+An activity sequence is a set of activity groups (from <code><a href='activity_groups.html'>activity_groups</a></code>)
+that are tied together at location level for a specific scheme in a module,
+with a specific chronological order and a specific intent.</p>
     </div>
 
 
@@ -149,20 +149,15 @@ depending on the module.</p>
 to the nature of the activity or other requirements or restrictions, so the
 frequency of some activities may be higher but the overall chronology remains
 in place.</p>
-    <h2 class="hasAnchor" id="note"><a class="anchor" href="#note"></a>Note</h2>
-
-    
-
-
-<p>Currently, <code>activity_sequences</code> is also the place where the activity groups
-are inherently defined (i.e. which activities they are composed of),
-although this is no logical place for this. The plan is to isolate that
-aspect so that <code>activity_sequences</code> can be replaced by an object
-<code>activity_group_sequences</code>.</p>
+<p>The data frame does not contain older versions of activity sequences; it
+reflects the current activity sequences only. This in turn defines which
+activity groups (from <code><a href='activity_groups.html'>activity_groups</a></code>) and activities (from
+<code><a href='activities.html'>activities</a></code>) are currently accepted and supported in the REP workflow.</p>
     <h2 class="hasAnchor" id="see-also"><a class="anchor" href="#see-also"></a>See also</h2>
 
     <div class='dont-index'><p>Other defining REP objects:
 <code><a href='activities.html'>activities</a></code>,
+<code><a href='activity_groups.html'>activity_groups</a></code>,
 <code><a href='domains.html'>domains</a></code>,
 <code><a href='mod_scheme_vars.html'>mod_scheme_vars</a></code>,
 <code><a href='module_domains.html'>module_domains</a></code>,
