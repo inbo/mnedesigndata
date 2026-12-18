@@ -44,7 +44,7 @@ areas that are mutually exclusive in space.
 
 \seealso{
 Other REP objects of the design outcome:
-\code{\link{fag_stratum_grts_calendar}},
+\code{\link{fag_strata_grts_calendar}},
 \code{\link{scheme_moco_ps_spsubset_fag_stratum_sppost_spsamples_calendar}},
 \code{\link{scheme_moco_ps_spsubset_targetfag_stratum_sppost_spsamples_calendar}},
 \code{\link{scheme_moco_ps_stratum_sppost_spsamples_spares}}

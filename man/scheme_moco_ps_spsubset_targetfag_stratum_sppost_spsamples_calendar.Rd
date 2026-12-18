@@ -26,13 +26,13 @@ target FAGs, cf. \code{\link{scheme_ps_target_paneldesign}}.
 
 The spatiotemporal samples are not further used in the REP workflow, but the
 object can be useful to add some attributes to FAG occasions from
-\code{\link{fag_stratum_grts_calendar}}, such as the involved scheme, module combo,
+\code{\link{fag_strata_grts_calendar}}, such as the involved scheme, module combo,
 panel set and targetpanel. This has been done in the 'code snippets' (e.g.
 \code{\link{fieldwork_shortterm_prioritization_by_stratum}}).
 }
 \seealso{
 Other REP objects of the design outcome:
-\code{\link{fag_stratum_grts_calendar}},
+\code{\link{fag_strata_grts_calendar}},
 \code{\link{scheme_moco_ps_spsubset_fag_stratum_sppost_spsamples_calendar}},
 \code{\link{scheme_moco_ps_stratum_sppost_spsamples}},
 \code{\link{scheme_moco_ps_stratum_sppost_spsamples_spares}}
